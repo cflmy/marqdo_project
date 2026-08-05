@@ -1,0 +1,5 @@
+.marqdo/
+**/reports/
+**/out/
+**/*.vsix
+.DS_Store
